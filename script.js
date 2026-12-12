@@ -7,9 +7,9 @@
 const ME = {
   name: "Bhuvaneshwari M",
   email: "bhuvanamozhi7@gmail.com",
-  photo: "images/hero.jpg",             // FULL-PAGE background photo (Home)
+  photo: "hero.jpg",             // FULL-PAGE background photo (Home)
   heroPosition: "85% 30%",              // photo position (x% y%)
-  aboutPhoto: "images/about.jpg",       // About Me photo
+  aboutPhoto: "about.jpg",       // About Me photo
   resume: "resume.pdf",
   linkedin: "https://www.linkedin.com/in/bhuvaneshwari-m-84490b386",
   github: "https://github.com/bhuvanamozhi7-maker",
@@ -50,37 +50,37 @@ const DATA = {
      links:[{label:"YOUTUBE CHANNEL", url:"https://www.youtube.com/@bhuvicreations-x3z"}]}
   ],
   certifications: [
-    {src:"images/cert-nptel.jpg", title:"NPTEL – Programming in Java", sub:"Elite + Silver · Score 75%",
+    {src:"cert-nptel.jpg", title:"NPTEL – Programming in Java", sub:"Elite + Silver · Score 75%",
      meta:[["Issued by","NPTEL (IIT Kharagpur)"],["Result","Elite + Silver"],["Score","75%"],["Session","Jul–Oct 2026 · 12 weeks"]],
      desc:"Completed the 12-week NPTEL course Programming in Java with a consolidated score of 75% (online assignments 22.31/25, proctored exam 52.5/75) and earned the Elite + Silver certification."},
-    {src:"images/cert-ibm.jpg", title:"IBM SkillsBuild – Build Your First Chatbot", sub:"Completed · 15 May 2026",
+    {src:"cert-ibm.jpg", title:"IBM SkillsBuild – Build Your First Chatbot", sub:"Completed · 15 May 2026",
      meta:[["Issued by","IBM SkillsBuild"],["Completed on","15 May 2026"],["Learning hours","1 hr"]],
      desc:"Completion certificate for the IBM SkillsBuild course Build Your First Chatbot."},
-    {src:"images/cert-python.jpg", title:"LearnTube.ai – Python Assessment", sub:"Certificate of Completion · 23 June 2026",
+    {src:"cert-python.jpg", title:"LearnTube.ai – Python Assessment", sub:"Certificate of Completion · 23 June 2026",
      meta:[["Issued by","LearnTube.ai"],["Date","23 June 2026"]],
      desc:"Certificate of Completion for the Python Assessment."},
-    {src:"images/cert-wadhwani-letter.jpg", title:"Wadhwani Foundation – Ignite Bootcamp", sub:"Letter of Completion · 13 Sept 2026",
+    {src:"cert-wadhwani-letter.jpg", title:"Wadhwani Foundation – Ignite Bootcamp", sub:"Letter of Completion · 13 Sept 2026",
      meta:[["Issued by","Wadhwani Foundation"],["Completed on","13 September 2026"],["Training","18 hours"]],
      desc:"Letter of Completion for the Ignite Bootcamp Full programme, after completing all prescribed assessments within the defined timeline."}
   ],
   achievements: [
-    {src:"images/ach-film.jpg", title:"First Position – Documentary Film Competition", sub:"Team SHERA · English and Literature Club",
+    {src:"ach-film.jpg", title:"First Position – Documentary Film Competition", sub:"Team SHERA · English and Literature Club",
      meta:[["Position","First Position"],["Team","SHERA"],["Film","The Lives Fighting Poverty"],["Organised by","Department of English and Literature Club"]],
      desc:"Secured first position in the Documentary Feature Film Competition for the film 'The Lives Fighting Poverty' as part of Team SHERA."},
-    {src:"images/ach-speech.jpg", title:"Second Prize – State-Level Speech Competition", sub:"2025 · Honoured by school",
+    {src:"ach-speech.jpg", title:"Second Prize – State-Level Speech Competition", sub:"2025 · Honoured by school",
      meta:[["Result","Second Prize (State level)"],["Year","2025"],["School","Government Higher Secondary School, Vazhaipandhal"],["Class","12th A"]],
      desc:"Won second prize in a state-level speech competition in 2025. My school honoured the achievement with a memento."},
-    {src:"images/ach-wadhwani-gold.jpg", title:"Wadhwani Foundation – Gold Certificate", sub:"Venture Idea Development",
+    {src:"ach-wadhwani-gold.jpg", title:"Wadhwani Foundation – Gold Certificate", sub:"Venture Idea Development",
      meta:[["Awarded by","Wadhwani Foundation"],["Programme","Ignite Bootcamp Full"],["Date","14 September 2026"],["Training","18 hours"]],
      desc:"Received a Gold Certificate for Venture Idea Development, recognising a Certified Practice Venture developed during the Ignite Bootcamp."},
-    {src:"images/ach-ignitex-cert.jpg", more:["images/ach-ignitex-team.jpg"], title:"Student Coordinator – IGNITEX'26", sub:"National Level Symposium · 9–10 Sept 2026",
+    {src:"ach-ignitex-cert.jpg", more:["images/ach-ignitex-team.jpg"], title:"Student Coordinator – IGNITEX'26", sub:"National Level Symposium · 9–10 Sept 2026",
      meta:[["Role","Student Coordinator"],["Event","IGNITEX'26"],["Dates","09 and 10 September 2026"],["Organised by","School of Computing, Sathyabama Institute of Science and Technology"]],
      desc:"Served as a Student Coordinator for IGNITEX'26 and conducted two rounds of the event. For one round, I designed and developed an AI Puzzle game.",
      links:[{label:"AI PUZZLE GAME", url:"https://ai-puzzle-level-2.web.app"}]},
-    {src:"images/ach-innovatex-1.jpg", more:["images/ach-innovatex-2.jpg"], title:"Coordinator – INNOVATEX", sub:"Sathyabama Institute of Science and Technology",
+    {src:"ach-innovatex-1.jpg", more:["images/ach-innovatex-2.jpg"], title:"Coordinator – INNOVATEX", sub:"Sathyabama Institute of Science and Technology",
      meta:[["Role","Coordinator"],["Event","INNOVATEX"],["Venue","Sathyabama Institute of Science and Technology, Sriperumbudur Campus"]],
      desc:"Served as a coordinator for INNOVATEX at Sathyabama Institute of Science and Technology."},
-    {src:"images/ach-sih-1.jpg", more:["images/ach-sih-2.jpg"], title:"Technical Role – SIH", sub:"Hackathon",
+    {src:"ach-sih-1.jpg", more:["images/ach-sih-2.jpg"], title:"Technical Role – SIH", sub:"Hackathon",
      meta:[["Role","Technical role"],["Event","SIH"]],
      desc:"Worked in a technical role at SIH."},
     {title:"Team Captain – Interview AI Coach", sub:"Startup idea"}
