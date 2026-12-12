@@ -1,0 +1,146 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Bhuvaneshwari M | Aspiring Machine Learning Engineer</title>
+<meta name="description" content="Portfolio of Bhuvaneshwari M, B.E. CSE (AI &amp; ML) student at Sathyabama Institute of Science and Technology.">
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;1,400;1,500&family=Montserrat:wght@300;400;500&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<nav>
+  <div class="logo serif">BM.</div>
+  <button class="menu" id="menuBtn" aria-label="Menu">☰</button>
+  <ul id="menuList">
+    <li><a href="#home">Home</a></li>
+    <li><a href="#about">About</a></li>
+    <li><a href="#skills">Skills</a></li>
+    <li><a href="#education">Education</a></li>
+    <li><a href="#projects">Projects</a></li>
+    <li><a href="#certifications">Certifications</a></li>
+    <li><a href="#achievements">Achievements</a></li>
+    <li><a href="#learning">Learning</a></li>
+    <li><a href="#resume">Resume</a></li>
+    <li><a href="#contact">Contact</a></li>
+  </ul>
+</nav>
+
+<!-- HOME -->
+<header class="hero" id="home">
+  <div style="position:relative;z-index:2">
+    <div class="tag">ASPIRING<br>MACHINE LEARNING<br>ENGINEER</div>
+    <h1 class="serif">BHUVANESHWARI<span>M</span></h1>
+    <div class="deg">
+      <b>B.E. CSE · AI &amp; ML</b>
+      Second-year student at Sathyabama Institute of Science and Technology, passionate about programming, Artificial Intelligence and building creative digital projects.
+    </div>
+    <div class="btns">
+      <a class="btn red" href="#projects">VIEW PROJECTS</a>
+      <a class="btn" id="dlHero" download>DOWNLOAD RESUME</a>
+    </div>
+    <div class="soc"><a id="heroLi" target="_blank" rel="noopener">LinkedIn</a><a id="heroGh" target="_blank" rel="noopener">GitHub</a></div>
+  </div>
+
+  <div class="herobg"><div class="layer" id="layer"></div></div>
+  <div class="shade"></div>
+</header>
+
+<!-- ABOUT -->
+<section class="blk" id="about">
+  <div class="rv about-grid">
+    <div>
+      <h2 class="serif">About <em>Me</em></h2>
+      <p class="lead" id="aboutText"></p>
+    </div>
+    <div class="about-pic" id="aboutPic"></div>
+  </div>
+</section>
+
+<!-- SKILLS -->
+<section class="blk alt" id="skills">
+  <div class="rv">
+    <h2 class="serif">My <em>Skills</em></h2>
+    <div class="sk" id="skillList"></div>
+  </div>
+</section>
+
+<!-- EDUCATION -->
+<section class="blk" id="education">
+  <div class="rv">
+    <h2 class="serif"><em>Education</em></h2>
+    <div class="edu" id="eduList"></div>
+  </div>
+</section>
+
+<!-- PROJECTS -->
+<section class="blk alt" id="projects">
+  <div class="rv"><h2 class="serif"><em>Projects</em></h2>
+  <p class="lead">Projects I have built and created. Click a card to view details.</p>
+  <div class="grid" data-set="projects"></div></div>
+</section>
+
+<!-- CERTIFICATIONS -->
+<section class="blk" id="certifications">
+  <div class="rv"><h2 class="serif">Certi<em>fications</em></h2>
+  <p class="lead">Click a certification to view it full screen with its details.</p>
+  <div class="grid" data-set="certifications"></div></div>
+</section>
+
+<!-- ACHIEVEMENTS -->
+<section class="blk alt" id="achievements">
+  <div class="rv"><h2 class="serif">Achieve<em>ments</em></h2>
+  <p class="lead">Click a card to view photos and details.</p>
+  <div class="grid" data-set="achievements"></div></div>
+</section>
+
+<!-- CURRENTLY LEARNING -->
+<section class="blk" id="learning">
+  <div class="rv"><h2 class="serif">Currently <em>Learning</em></h2>
+  <p class="lead">Building stronger foundations for a career in Machine Learning.</p>
+  <div class="grid" data-set="learning" data-text></div></div>
+</section>
+
+<!-- RESUME -->
+<section class="blk alt" id="resume">
+  <div class="rv">
+    <h2 class="serif"><em>Resume</em></h2>
+    <p class="lead">View my resume online or download a copy as a PDF.</p>
+    <div class="btns">
+      <button class="btn red" id="resumeBtn">VIEW RESUME</button>
+      <a class="btn" id="dlResume2" download>DOWNLOAD PDF</a>
+    </div>
+  </div>
+</section>
+
+<!-- CONTACT -->
+<section class="contact" id="contact">
+  <p style="font-size:11px;letter-spacing:.3em;color:var(--mut)">LET'S CONNECT</p>
+  <a class="mail serif" id="mailLink"></a>
+  <div class="links" id="contactLinks"></div>
+</section>
+<footer id="foot"></footer>
+
+<!-- FULLSCREEN VIEWER -->
+<div class="ov" id="lb">
+  <button class="x" onclick="closeAll()" aria-label="Close">×</button>
+  <img alt="">
+  <div class="thumbs" id="lbTh"></div>
+  <div class="info"><h3 class="serif" id="lbT"></h3><div class="meta" id="lbM"></div><p id="lbD"></p></div>
+</div>
+
+<!-- RESUME VIEWER -->
+<div class="ov" id="rs">
+  <button class="x" onclick="closeAll()" aria-label="Close">×</button>
+  <div class="bar">
+    <a class="btn red" id="dlResume" download>DOWNLOAD</a>
+    <a class="btn" id="newTab" target="_blank" rel="noopener">OPEN IN NEW TAB</a>
+    <span class="note">If blank: put resume.pdf next to index.html</span>
+  </div>
+  <iframe id="rsFrame" title="Resume"></iframe>
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>
