@@ -33,17 +33,17 @@ const SKILLS = {
 /* src = main photo, more = extra photos (fullscreen la thumbnails ah varum), links = buttons */
 const DATA = {
   projects: [
-    {src:"images/proj-portfolio.jpg", title:"Personal Portfolio Website", sub:"HTML · CSS · JavaScript",
+    {src:"proj-portfolio.jpg", title:"Personal Portfolio Website", sub:"HTML · CSS · JavaScript",
      blurb:"A personal portfolio website developed using HTML, CSS and JavaScript.",
      meta:[["Type","Web development"],["Built with","HTML, CSS, JavaScript"]],
      desc:"A personal portfolio website developed using HTML, CSS and JavaScript to present my skills, projects and certifications.",
      links:[{label:"LIVE SITE", url:"https://bhuvanamozhi7-maker.github.io/portfolio/"}]},
-    {src:"images/proj-bobo.png", title:"Bobo's Magical Toy Adventure", sub:"Children's colouring book",
+    {src:"proj-bobo.png", title:"Bobo's Magical Toy Adventure", sub:"Children's colouring book",
      blurb:"A 28-page children's colouring book project.",
      meta:[["Type","Children's colouring book"],["Length","28 pages"]],
      desc:"A 28-page children's colouring book project.",
      links:[]},
-    {src:"images/proj-bhuvi-logo.jpg", more:["images/proj-bhuvi-channel.jpg"], title:"Bhuvi Creations", sub:"Tamil storytelling · AI content",
+    {src:"proj-bhuvi-logo.jpg", more:["images/proj-bhuvi-channel.jpg"], title:"Bhuvi Creations", sub:"Tamil storytelling · AI content",
      blurb:"Tamil storytelling and AI-assisted cinematic content creation.",
      meta:[["Platform","YouTube"],["Focus","Tamil storytelling"],["Approach","AI-assisted cinematic content creation"]],
      desc:"A YouTube channel for Tamil storytelling and AI-assisted cinematic content creation.",
